@@ -171,6 +171,6 @@ Obrigado por usar FE-Next! Se gostou, não esqueça de dar uma ⭐ no repositór
 
 <div align="center">
 
-**Feito com ❤️ por Leandro Filipy**
+**Next é uma bosta**
 
 </div>
